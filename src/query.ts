@@ -71,7 +71,7 @@ export function parseQuery<T extends ParsedQuery = ParsedQuery>(
  *
  * @group Query_utils
  */
-export function encodeQueryItem(
+export function encodeQueryEntry(
   key: string,
   value: QueryValue | QueryValue[],
 ): string {
@@ -102,7 +102,7 @@ export function encodeQueryItem(
 export function stringifyQuery(query: QueryObject): string {
   return Object.keys(query)
     .filter((k) => query[k] !== undefined)
-    .map((k) => encodeQueryItem(k, query[k]))
+    .map((k) => encodeQueryEntry(k, query[k]))
     .filter(Boolean)
     .join("&");
 }
