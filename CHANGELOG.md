@@ -2,6 +2,18 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+## v2.1.1
+
+[compare changes](https://github.com/Thirumurugan-12/ufo/compare/v2.1.0...v2.1.1)
+
+### 🩹 Fixes
+
+- **withBase, withoutBase:** Prevent false prefix matches ([#42](https://github.com/Thirumurugan-12/ufo/pull/42))
+
+### 🏡 Chore
+
+- **deps:** Update all non-major dependencies ([#41](https://github.com/Thirumurugan-12/ufo/pull/41))
+
 ## v2.1.0
 
 [compare changes](https://github.com/Thirumurugan-12/ufo/compare/v2.0.0...v2.1.0)
