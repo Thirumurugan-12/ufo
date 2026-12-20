@@ -2,6 +2,19 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+## v2.0.0
+
+[compare changes](https://github.com/Thirumurugan-12/ufo/compare/v1.5.4...v2.0.0)
+
+### ⚠️ Breaking Changes
+
+- **deps:** Update autofix-ci/action digest to ff86a55 ([#1](https://github.com/Thirumurugan-12/ufo/pull/1))
+- **deps:** Update all non-major dependencies ([#2](https://github.com/Thirumurugan-12/ufo/pull/2))
+- **deps:** Update all non-major dependencies ([#3](https://github.com/Thirumurugan-12/ufo/pull/3))
+- **deps:** Update all non-major dependencies ([#4](https://github.com/Thirumurugan-12/ufo/pull/4))
+- **deps:** Update all non-major dependencies ([#5](https://github.com/Thirumurugan-12/ufo/pull/5))
+- **deps:** Update all non-major dependencies ([#6](https://github.com/Thirumurugan-12/ufo/pull/6))
+
 ## v1.5.4
 
 [compare changes](https://github.com/unjs/ufo/compare/v1.5.3...v1.5.4)
