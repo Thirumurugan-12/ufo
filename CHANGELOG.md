@@ -2,6 +2,22 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+## v2.1.2
+
+[compare changes](https://github.com/Thirumurugan-12/ufo/compare/v2.1.1...v2.1.2)
+
+### 🩹 Fixes
+
+- **withoutBase:** Collapse leading slashes ([#49](https://github.com/Thirumurugan-12/ufo/pull/49))
+
+### 🏡 Chore
+
+- Update deps ([#44](https://github.com/Thirumurugan-12/ufo/pull/44))
+- **deps:** Update autofix-ci/action digest to 7a166d7 ([#45](https://github.com/Thirumurugan-12/ufo/pull/45))
+- Update deps ([#46](https://github.com/Thirumurugan-12/ufo/pull/46))
+- **deps:** Update pnpm to v10.33.2 ([#47](https://github.com/Thirumurugan-12/ufo/pull/47))
+- **deps:** Update codecov/codecov-action action to v6 ([#48](https://github.com/Thirumurugan-12/ufo/pull/48))
+
 ## v2.1.1
 
 [compare changes](https://github.com/Thirumurugan-12/ufo/compare/v2.1.0...v2.1.1)
