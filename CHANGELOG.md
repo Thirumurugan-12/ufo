@@ -2,6 +2,18 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+## v2.0.0
+
+[compare changes](https://github.com/Thirumurugan-12/ufo/compare/v1.6.0...v2.0.0)
+
+### ⚠️ Breaking Changes
+
+- Tidy query helpers: remove `encodeQueryItem`, add `encodeQueryEntry` ([#30](https://github.com/Thirumurugan-12/ufo/pull/30))
+
+### 🏡 Chore
+
+- **release:** V1.6.0 ([#28](https://github.com/Thirumurugan-12/ufo/pull/28))
+
 ## v1.6.0
 
 [compare changes](https://github.com/Thirumurugan-12/ufo/compare/v1.5.4...v1.6.0)
