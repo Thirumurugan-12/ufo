@@ -2,6 +2,24 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+## v2.1.0
+
+[compare changes](https://github.com/Thirumurugan-12/ufo/compare/v2.0.0...v2.1.0)
+
+### 🚀 Enhancements
+
+- **parsePath:** Fix return type and add `ParsedPath` type ([#39](https://github.com/Thirumurugan-12/ufo/pull/39))
+
+### 🏡 Chore
+
+- Add more examples in jsdoc ([#32](https://github.com/Thirumurugan-12/ufo/pull/32))
+- **deps:** Update autofix-ci/action digest to 635ffb0 ([#33](https://github.com/Thirumurugan-12/ufo/pull/33))
+- Update deps ([#34](https://github.com/Thirumurugan-12/ufo/pull/34))
+- Lint ([#35](https://github.com/Thirumurugan-12/ufo/pull/35))
+- **deps:** Update actions/setup-node action to v6 ([#36](https://github.com/Thirumurugan-12/ufo/pull/36))
+- **deps:** Update actions/checkout action to v6 ([#37](https://github.com/Thirumurugan-12/ufo/pull/37))
+- Fix exports condition order to prefer esm with default fallback ([#38](https://github.com/Thirumurugan-12/ufo/pull/38))
+
 ## v2.0.0
 
 [compare changes](https://github.com/Thirumurugan-12/ufo/compare/v1.6.0...v2.0.0)
