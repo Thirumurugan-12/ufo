@@ -2,6 +2,14 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+## v1.5.6
+
+[compare changes](https://github.com/Thirumurugan-12/ufo/compare/v1.5.5...v1.5.6)
+
+### 🩹 Fixes
+
+- **parseFilename:** Use optional chaining to access `opts.strict` ([#77](https://github.com/Thirumurugan-12/ufo/pull/77))
+
 ## v1.5.5
 
 [compare changes](https://github.com/Thirumurugan-12/ufo/compare/v1.5.4...v1.5.5)
