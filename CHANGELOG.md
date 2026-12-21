@@ -2,6 +2,40 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+## v1.5.5
+
+[compare changes](https://github.com/Thirumurugan-12/ufo/compare/v1.5.4...v1.5.5)
+
+### 🩹 Fixes
+
+- **parseQuery:** Use object with null prototype ([#75](https://github.com/Thirumurugan-12/ufo/pull/75))
+
+### 🏡 Chore
+
+- **deps:** Update autofix-ci/action digest to ff86a55 ([#52](https://github.com/Thirumurugan-12/ufo/pull/52))
+- **deps:** Update all non-major dependencies ([#53](https://github.com/Thirumurugan-12/ufo/pull/53))
+- **deps:** Update all non-major dependencies ([#54](https://github.com/Thirumurugan-12/ufo/pull/54))
+- **deps:** Update all non-major dependencies ([#55](https://github.com/Thirumurugan-12/ufo/pull/55))
+- **deps:** Update all non-major dependencies ([#56](https://github.com/Thirumurugan-12/ufo/pull/56))
+- **deps:** Update all non-major dependencies ([#57](https://github.com/Thirumurugan-12/ufo/pull/57))
+- **deps:** Update all non-major dependencies ([#58](https://github.com/Thirumurugan-12/ufo/pull/58))
+- **deps:** Update all non-major dependencies ([#59](https://github.com/Thirumurugan-12/ufo/pull/59))
+- Consistent spelling in JSDoc comments & update automd syntax ([#60](https://github.com/Thirumurugan-12/ufo/pull/60))
+- **deps:** Update all non-major dependencies ([#61](https://github.com/Thirumurugan-12/ufo/pull/61))
+- **deps:** Update all non-major dependencies ([#62](https://github.com/Thirumurugan-12/ufo/pull/62))
+- **deps:** Update all non-major dependencies ([#63](https://github.com/Thirumurugan-12/ufo/pull/63))
+- Clarify `withBase` jsdocs ([#64](https://github.com/Thirumurugan-12/ufo/pull/64))
+- Apply automated lint fixes ([#65](https://github.com/Thirumurugan-12/ufo/pull/65))
+- **query:** Validate more than 2 values for key ([#66](https://github.com/Thirumurugan-12/ufo/pull/66))
+- Fix typos ([#67](https://github.com/Thirumurugan-12/ufo/pull/67))
+- **deps:** Update autofix-ci/action digest to 551dded ([#68](https://github.com/Thirumurugan-12/ufo/pull/68))
+- Spelling and formatting ([#69](https://github.com/Thirumurugan-12/ufo/pull/69))
+- Apply automated lint fixes ([#70](https://github.com/Thirumurugan-12/ufo/pull/70))
+- Update dev dependencies ([#71](https://github.com/Thirumurugan-12/ufo/pull/71))
+- Lint ([#72](https://github.com/Thirumurugan-12/ufo/pull/72))
+- **deps:** Update codecov/codecov-action action to v5 ([#73](https://github.com/Thirumurugan-12/ufo/pull/73))
+- Always update corepack ([#74](https://github.com/Thirumurugan-12/ufo/pull/74))
+
 ## v1.5.4
 
 [compare changes](https://github.com/unjs/ufo/compare/v1.5.3...v1.5.4)
