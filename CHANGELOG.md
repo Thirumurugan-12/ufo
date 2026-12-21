@@ -2,6 +2,14 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+## v1.6.0
+
+[compare changes](https://github.com/Thirumurugan-12/ufo/compare/v1.5.6...v1.6.0)
+
+### 🚀 Enhancements
+
+- Add `filterQuery` utility ([#79](https://github.com/Thirumurugan-12/ufo/pull/79))
+
 ## v1.5.6
 
 [compare changes](https://github.com/Thirumurugan-12/ufo/compare/v1.5.5...v1.5.6)
